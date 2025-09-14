@@ -1,0 +1,17 @@
+# Python
+.venv
+__pycache__/
+
+# vscode
+.vscode
+
+# proj
+strategy/
+utils/plot.py
+backtest.ipynb
+scan.ipynb
+requirements.txt
+stock_minute_data.duckdb
+stock_fzline_data.duckdb
+stock_lday_data.duckdb
+duckdb-env/
